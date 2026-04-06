@@ -1,0 +1,36 @@
+EMERGENCY CARDIAC EVALUATION
+=============================
+
+PATIENT: Robert Williams
+ID: HD-2025-003
+Date: October 12, 2025
+
+CRITICAL PARAMETERS:
+Age: 68
+Sex: Male
+Blood Pressure: 178 mmHg
+Cholesterol: 350 mg/dL
+Fasting Blood Sugar: 168 mg/dL
+Resting ECG: 2
+Maximum Heart Rate: 110 bpm
+Exercise Angina: 1
+Oldpeak: 4.2
+Slope: 0
+CA: 3
+Thal: 3
+CP: 0
+
+EMERGENCY FINDINGS:
+Patient admitted with acute chest discomfort. Elevated blood pressure and cholesterol.
+ECG shows left ventricular hypertrophy. Severely reduced exercise tolerance with
+significant ST depression (4.2mm). Fluoroscopy confirms three-vessel coronary disease.
+Fixed defect on thallium scan indicates previous myocardial damage.
+
+URGENT RECOMMENDATION:
+Immediate cardiology consultation. Consider coronary angiography and possible
+revascularization procedure. High risk for major adverse cardiac events.
+
+Emergency Physician: Dr. Jennifer Lopez, MD
+Emergency Cardiology
+Metropolitan Hospital
+

@@ -1,0 +1,37 @@
+MEDICAL CARDIOVASCULAR ASSESSMENT REPORT
+==========================================
+
+PATIENT INFORMATION:
+Name: John Doe
+Medical Record Number: HD-2025-001
+Date of Examination: October 12, 2025
+
+VITAL SIGNS AND CLINICAL PARAMETERS:
+Age: 63
+Sex: Male
+Blood Pressure: 152 mmHg
+Cholesterol: 286 mg/dL
+Fasting Blood Sugar: 145 mg/dL
+Resting ECG: 1
+Maximum Heart Rate: 148 bpm
+Exercise Angina: 1
+ST Depression (Oldpeak): 2.3
+Slope: 2
+Major Vessels (CA): 2
+Thalassemia (Thal): 3
+Chest Pain Type (CP): 3
+
+CLINICAL FINDINGS:
+Patient presents with typical angina and elevated cardiovascular risk factors.
+Resting electrocardiogram shows ST-T wave abnormality. Exercise-induced angina 
+confirmed during stress test. ST depression observed at 2.3mm during peak exercise.
+Fluoroscopy revealed 2 major vessels with significant stenosis.
+
+RECOMMENDATIONS:
+Further cardiac evaluation recommended. Patient advised on lifestyle modifications
+and pharmacological intervention. Follow-up appointment scheduled for comprehensive
+treatment plan.
+
+Physician: Dr. Sarah Mitchell, MD
+Cardiology Department
+City Heart Hospital

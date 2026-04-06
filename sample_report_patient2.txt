@@ -1,0 +1,35 @@
+CARDIAC HEALTH ASSESSMENT REPORT
+==================================
+
+PATIENT DETAILS:
+Name: Emily Johnson
+Record ID: HD-2025-002
+Assessment Date: October 12, 2025
+
+CARDIOVASCULAR PARAMETERS:
+Age: 45
+Sex: Female
+Resting BP: 120 mmHg
+Serum Cholesterol: 200 mg/dL
+Fasting Blood Sugar: 95 mg/dL
+Resting ECG: 0
+Max Heart Rate: 175 bpm
+Exercise Angina: 0
+ST Depression: 0.0
+Slope: 1
+Major Vessels: 0
+Thal: 2
+Chest Pain: 1
+
+ASSESSMENT SUMMARY:
+Patient demonstrates excellent cardiovascular health with no significant risk factors.
+All vital parameters within normal ranges. No exercise-induced symptoms. 
+Electrocardiogram shows normal sinus rhythm. No evidence of coronary artery stenosis.
+
+CONCLUSION:
+Routine annual follow-up recommended. Continue current healthy lifestyle practices
+including regular exercise and balanced nutrition.
+
+Attending Physician: Dr. Michael Chen, MD
+Preventive Cardiology Unit
+Wellness Medical Center

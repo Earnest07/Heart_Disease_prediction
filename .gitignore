@@ -1,0 +1,21 @@
+# Python virtual environments
+.venv/
+HeartDisease/backend/venv/
+
+# Node modules
+HeartDisease/heart-disease-frontend/node_modules/
+
+# Uploads (runtime generated data)
+HeartDisease/uploads/
+HeartDisease/backend/uploads/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
